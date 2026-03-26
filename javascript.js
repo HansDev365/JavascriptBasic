@@ -153,8 +153,6 @@ Try changing userMale to both true and false and use console.log to check
 that your condition works correctly.
 ******************************************************************************/
 
-//const userMale = false;
-
 // Write the code for task 5 here
 
 // True = Male False = Female
